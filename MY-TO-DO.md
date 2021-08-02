@@ -11,8 +11,8 @@ My daily TO-DO
 * 30Mins
   * 책읽기 (PM 10:45 ~ PM 11:15)
     - [ ] 데이터 중심 애플리케이션 설계
-  * 알고리즘 공부 (PM 11:20 ~ PM 11:50)
-  * golang 공부 (PM 11:55 ~ PM 12:25)
+  - [ ] 알고리즘 공부 (PM 11:20 ~ PM 11:50)
+  - [ ] golang 공부 (PM 11:55 ~ PM 12:25)
   * 코딩 (PM 12:30 ~ AM 01:00)
     - [ ] [morseGo](https://github.com/hellworld-io/morseGo)
   
@@ -28,7 +28,7 @@ My daily TO-DO
 * 30Mins
   * 책읽기 (PM 10:45 ~ PM 11:15)
     - [ ] 데이터 중심 애플리케이션 설계
-  * 알고리즘 공부 (PM 11:20 ~ PM 11:50)
-  * golang 공부 (PM 11:55 ~ PM 12:25)
+  - [ ] 알고리즘 공부 (PM 11:20 ~ PM 11:50)
+  - [ ] golang 공부 (PM 11:55 ~ PM 12:25)
   * 코딩 (PM 12:30 ~ AM 01:00)
     - [ ] [morseGo](https://github.com/hellworld-io/morseGo)
